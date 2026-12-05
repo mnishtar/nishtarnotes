@@ -15,7 +15,7 @@ Hokusai was a man committed to Great Work.
 
 He first tried to draw this wave in 1797, 34 years earlier. At 75, he wrote that “until the age of 70, nothing I drew was worthy of notice.” He hoped to reach 110, when “every dot and every stroke will be as though alive.”
 
-He made it to 88. On his deathbed, he said, “If heaven gave me another five years, I could become a true painter.”
+He made it to 88. On his deathbed, he is recorded as saying, “If heaven will extend my life by ten more years…” Then, after a pause: “If heaven will afford me five more years of life, then I’ll manage to become a true artist.”
 
 Hokusai had already made the most famous wave in the world. Yet in his own eyes, he had barely begun.
 
