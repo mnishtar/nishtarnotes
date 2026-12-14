@@ -11,6 +11,8 @@ Many of us grew up on these movies. What most people don't realize is that a per
 
 For more than fifty years, Disney made all their movies this way. Consider *Snow White and the Seven Dwarfs*. It took [750 artists three years to make](https://d23.com/disney-history/snow-white-and-the-seven-dwarfs/), and together they produced close to two million drawings.
 
+<figure><img src="/images/2026-12-13-snow-white-model-sheet.jpg" alt="Pencil model sheet of Snow White showing six poses and expressions, labeled Snow White Model Sheet 4, 1936" width="349" height="450" style="max-width:420px;margin:0 auto"><figcaption>Model sheet for Snow White (1936)</figcaption></figure>
+
 Each character lived on a cel, a clear plastic sheet laid over a painted background. An artist inked the outline on the front, then turned the sheet over and brushed the colors onto the back by hand.
 
 The animators knew they were making a cartoon. They stretched the world, exaggerated it, and bent it out of shape. **A drawing that copies life exactly feels dead because it leaves no room for imagination.**
