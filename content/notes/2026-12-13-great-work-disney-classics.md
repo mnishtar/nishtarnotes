@@ -3,7 +3,7 @@ title: Great Work: Disney Classics
 date: 2026-12-13
 topic: Great Work
 ---
-<figure><img src="/images/2026-12-13-snow-white-model-sheet.jpg" alt="Pencil model sheet of Snow White showing six poses and expressions, labeled Snow White Model Sheet 4, 1936" width="349" height="450" style="max-width:420px;margin:0 auto"><figcaption>Model sheet for Snow White (1936)</figcaption></figure>
+<figure><img src="/images/2026-12-13-little-mermaid-ship.jpg" alt="Ariel watches from the sea as a lit ship sails under a full moon and fireworks, a hand-painted frame from The Little Mermaid" width="1400" height="898"><figcaption><em>The Little Mermaid</em> (1989)</figcaption></figure>
 
 **In 1989, Disney released *The Little Mermaid*.** [According to the Smithsonian](https://www.si.edu/object/snow-white-colored-animation-celluloid:nmah_1821662), it was the last Disney feature painted by hand. One year later, they all went digital.
 
