@@ -1,5 +1,5 @@
 ---
-title: Why is the hour before bed so important?
+title: How do you spend the hour before bed?
 date: 2026-12-12
 topic: Sleep
 ---
