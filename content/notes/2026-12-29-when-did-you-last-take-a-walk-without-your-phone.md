@@ -1,5 +1,5 @@
 ---
-title: When did you last take a walk without your phone?
+title: When did you last take a walk in nature without your phone?
 date: 2026-12-29
 topic: Attention
 ---
